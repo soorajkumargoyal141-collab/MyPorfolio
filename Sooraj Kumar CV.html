@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Sooraj Kumar — CV</title>
+<meta name="description" content="CV of Sooraj Kumar — digital content creator, AI video producer and computer education designer from Umerkot, Pakistan." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0a1f44; --navy-2:#0e2a5c; --royal:#1d4ed8; --royal-soft:#e8eefc;
+    --gold:#c9a227; --gold-bright:#e3c565; --ink:#16233f; --muted:#5a6a8a;
+    --bg:#f4f6fb; --card:#ffffff; --line:#dbe3f2; --chip:#eef2fb;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --navy:#071633; --navy-2:#0b2150; --royal:#6f9bff; --royal-soft:#12275a;
+      --gold:#d9b64a; --gold-bright:#eed07e; --ink:#e9eefb; --muted:#a3b2d4;
+      --bg:#060f26; --card:#0b1a3d; --line:#1e3468; --chip:#12275a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--royal)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Hero ---------- */
+  header.hero{
+    background:
+      radial-gradient(720px 340px at 88% -60px, rgba(201,162,39,.28), transparent 62%),
+      radial-gradient(560px 300px at -80px 110%, rgba(29,78,216,.55), transparent 60%),
+      linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 68%,#123a7d 100%);
+    color:#fff; padding:56px 0 0; overflow:hidden;
+  }
+  .hero-grid{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+  .monogram{
+    flex:0 0 auto;width:118px;height:118px;border-radius:50%;
+    display:grid;place-items:center;
+    font-family:"Playfair Display",Georgia,serif;font-size:44px;font-weight:700;letter-spacing:1px;
+    color:var(--gold-bright);background:rgba(255,255,255,.06);
+    border:2px solid var(--gold);
+    box-shadow:0 0 0 7px rgba(201,162,39,.16),0 18px 40px rgba(0,0,0,.35);
+  }
+  .hero h1{
+    font-family:"Playfair Display",Georgia,serif;font-weight:800;
+    font-size:clamp(38px,7vw,62px);line-height:1.05;margin:0 0 8px;letter-spacing:.2px;
+  }
+  .hero .role{font-size:clamp(16px,2.6vw,20px);color:#cdd9f6;margin:0 0 4px;font-weight:600}
+  .hero .role b{color:var(--gold-bright);font-weight:700}
+  .hero .place{color:#9db1dd;margin:0;font-size:15px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 34px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;
+    padding:10px 20px;border-radius:999px;font-weight:700;font-size:15px;
+    text-decoration:none;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;transition:transform .15s ease,background .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-gold{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#231a02}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.16)}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1px solid rgba(255,255,255,.16);
+  }
+  .stat{padding:18px 14px 20px;text-align:center}
+  .stat + .stat{border-left:1px solid rgba(255,255,255,.12)}
+  .stat .num{font-family:"Playfair Display",Georgia,serif;font-size:30px;font-weight:700;color:var(--gold-bright);line-height:1.1}
+  .stat .lbl{font-size:12.5px;color:#b9c8ec;letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
+
+  /* ---------- Sections ---------- */
+  main{padding:40px 0 8px}
+  section{margin-bottom:38px}
+  h2{
+    font-family:"Playfair Display",Georgia,serif;font-size:27px;font-weight:700;
+    margin:0 0 6px;color:var(--ink);
+  }
+  .rule{width:56px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold-bright));margin-bottom:18px}
+  .lead{font-size:17px;color:var(--ink);max-width:72ch;margin:0}
+  .lead .urdu{color:var(--royal);font-weight:600}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 22px 18px;
+  }
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--royal-soft);color:var(--royal);margin-bottom:12px;
+  }
+  .card h3{margin:0 0 6px;font-size:17.5px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+
+  .job{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:24px;margin-bottom:16px;
+  }
+  .job-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:baseline}
+  .job h3{margin:0;font-size:19px}
+  .job .org{color:var(--royal);font-weight:700}
+  .job .when{
+    font-size:13px;font-weight:700;color:#7a5f08;background:#f7ecc4;
+    padding:3px 12px;border-radius:999px;white-space:nowrap;
+  }
+  @media (prefers-color-scheme: dark){ .job .when{background:#3d2f05;color:var(--gold-bright)} }
+  .job ul{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:15.5px}
+  .job li{margin-bottom:6px}
+  .job li::marker{color:var(--gold)}
+
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    background:var(--chip);border:1px solid var(--line);color:var(--ink);
+    padding:8px 15px;border-radius:999px;font-size:14.5px;font-weight:600;
+  }
+
+  .platforms{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .platform{
+    display:flex;align-items:center;gap:14px;background:var(--card);
+    border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+    text-decoration:none;color:var(--ink);min-height:64px;
+  }
+  a.platform:hover{border-color:var(--gold)}
+  .platform .picon{
+    flex:0 0 auto;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:var(--navy);color:var(--gold-bright);
+  }
+  .platform .pname{font-weight:700;font-size:15.5px;line-height:1.3}
+  .platform .phandle{color:var(--muted);font-size:14px;line-height:1.35;word-break:break-word}
+  .platform .go{margin-left:auto;color:var(--gold);font-weight:700;flex:0 0 auto}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .panel h3{margin:0 0 10px;font-size:16.5px}
+  .panel ul{margin:0;padding-left:19px;color:var(--muted);font-size:15px}
+  .panel li{margin-bottom:5px}
+  .panel li::marker{color:var(--gold)}
+
+  .contact{
+    background:linear-gradient(150deg,var(--navy),var(--navy-2));
+    border-radius:20px;color:#fff;padding:34px 28px;text-align:center;margin-bottom:44px;
+  }
+  .contact h2{color:#fff}
+  .contact .rule{margin:0 auto 16px}
+  .contact p{color:#c4d2f2;max-width:56ch;margin:0 auto 22px;font-size:16px}
+  .contact .hero-actions{justify-content:center;margin:0}
+  #copyNote{color:var(--gold-bright);font-size:14px;min-height:21px;margin:14px 0 0;font-weight:600}
+
+  footer{padding:0 0 36px;text-align:center;color:var(--muted);font-size:13.5px}
+
+  @media (max-width:680px){
+    header.hero{padding-top:40px}
+    .hero-grid{flex-direction:column;text-align:center;gap:20px}
+    .hero-actions{justify-content:center}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(3){border-left:none}
+    .stat:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}
+    .cards,.platforms,.two{grid-template-columns:1fr}
+    .job{padding:20px}
+  }
+  @media print{
+    .hero-actions,#copyNote{display:none}
+    body{background:#fff}
+    header.hero,.contact{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="monogram" aria-hidden="true">SK</div>
+      <div>
+        <h1>Sooraj Kumar</h1>
+        <p class="role">Digital Content Creator &nbsp;·&nbsp; <b>AI Video Producer</b> &nbsp;·&nbsp; Computer Education Designer</p>
+        <p class="place">Umerkot, Pakistan</p>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="https://www.facebook.com/ai.video.funny.141" target="_blank" rel="noopener">Visit my Facebook Page</a>
+      <a class="btn btn-ghost" href="#work">See my work</a>
+      <button class="btn btn-ghost" id="copyBtn" type="button">Copy CV summary</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">4</div><div class="lbl">Social platforms</div></div>
+      <div class="stat"><div class="num">Daily</div><div class="lbl">Short comedy videos</div></div>
+      <div class="stat"><div class="num">Urdu</div><div class="lbl">Content language</div></div>
+      <div class="stat"><div class="num">141</div><div class="lbl">AI Comedy Club</div></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section aria-labelledby="about">
+    <h2 id="about">About me</h2>
+    <div class="rule"></div>
+    <p class="lead">
+      I am a content creator from Umerkot who makes short Urdu comedy videos with AI tools and
+      publishes them every day across Facebook, Instagram, YouTube and TikTok under
+      <strong>AI Comedy Club 141</strong> — <span class="urdu">“Jahan hansi, wahan hum!”</span>
+      Alongside this, I design posters and beginner-friendly computer learning material in Roman Urdu
+      for <strong>Super Sys-Tech Computers Centre, Umerkot</strong>, helping new students learn
+      computers in the language they speak every day.
+    </p>
+  </section>
+
+  <section aria-labelledby="cando">
+    <h2 id="cando">What I do</h2>
+    <div class="rule"></div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/></svg>
+        </div>
+        <h3>AI Video Production</h3>
+        <p>Short funny videos planned scene by scene — story, characters, dialogue and timing — then produced with AI video tools and finished ready to post.</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="m8.6 10.6 6.8-3.2M8.6 13.4l6.8 3.2"/></svg>
+        </div>
+        <h3>Social Media Management</h3>
+        <p>One brand, four accounts: matching name, profile and bio on Facebook, Instagram, YouTube and TikTok, with daily posting and audience growth.</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Computer Education Material</h3>
+        <p>Beginner lessons and practice sheets — like keyboard shortcut keys — written in simple Roman Urdu so first-time learners can follow easily.</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1" fill="currentColor"/><circle cx="12" cy="7.5" r="1" fill="currentColor"/><circle cx="15.5" cy="10" r="1" fill="currentColor"/><path d="M12 21c4 0 5-1.6 5-3.2 0-1.5-1.2-2.3-2.8-2.3H12a3 3 0 0 1-3-3"/></svg>
+        </div>
+        <h3>Design &amp; Thumbnails</h3>
+        <p>Elegant royal blue, navy and gold posters, plus eye-catching video thumbnails with clear, correctly spelled and readable text.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Work &amp; projects</h2>
+    <div class="rule"></div>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Founder &amp; Creator — <span class="org">AI Comedy Club 141</span></h3>
+        <span class="when">Ongoing · Daily</span>
+      </div>
+      <ul>
+        <li>Built one comedy brand across four platforms — Facebook Page, Instagram, YouTube and TikTok — with a matching name, profile picture and shayari bio.</li>
+        <li>Produce a short Urdu funny video every day, planned scene by scene with detailed Roman Urdu prompts.</li>
+        <li>Design a thumbnail before every upload and write the title, description and hashtags for each platform.</li>
+        <li>Cross-post every video to all four accounts and grow the audience step by step toward monetisation.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Design &amp; Learning Materials — <span class="org">Super Sys-Tech Computers Centre, Umerkot</span></h3>
+        <span class="when">Ongoing</span>
+      </div>
+      <ul>
+        <li>Design institute posters in an elegant royal blue, navy, white and metallic gold style.</li>
+        <li>Create beginner computer education content — lessons and practice sheets — in natural Roman Urdu.</li>
+        <li>Keep every design clean: correct spelling, readable text and proper alignment, with nothing unnecessary.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <div class="rule"></div>
+    <div class="chips">
+      <span class="chip">AI video generation</span>
+      <span class="chip">Scene-by-scene story planning</span>
+      <span class="chip">Roman Urdu scriptwriting</span>
+      <span class="chip">Thumbnail design</span>
+      <span class="chip">Poster &amp; flyer design</span>
+      <span class="chip">Facebook Pages</span>
+      <span class="chip">Instagram Reels</span>
+      <span class="chip">YouTube Shorts</span>
+      <span class="chip">TikTok</span>
+      <span class="chip">Titles, descriptions &amp; hashtags</span>
+      <span class="chip">Beginner computer teaching material</span>
+      <span class="chip">Daily content scheduling</span>
+    </div>
+  </section>
+
+  <section aria-labelledby="channels">
+    <h2 id="channels">My channels</h2>
+    <div class="rule"></div>
+    <div class="platforms">
+      <a class="platform" href="https://www.facebook.com/ai.video.funny.141" target="_blank" rel="noopener">
+        <span class="picon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8Z"/></svg>
+        </span>
+        <span>
+          <span class="pname">Facebook — AI Comedy Club 141</span><br />
+          <span class="phandle">facebook.com/ai.video.funny.141</span>
+        </span>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <div class="platform">
+        <span class="picon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>
+          <span class="pname">Instagram</span><br />
+          <span class="phandle">@aicomedyclub141</span>
+        </span>
+      </div>
+      <div class="platform">
+        <span class="picon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
+        </span>
+        <span>
+          <span class="pname">YouTube — AI Funny Club 141</span><br />
+          <span class="phandle">@aicomedyclub141</span>
+        </span>
+      </div>
+      <div class="platform">
+        <span class="picon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.8-1.2 2.8-3V3h3Z"/></svg>
+        </span>
+        <span>
+          <span class="pname">TikTok</span><br />
+          <span class="phandle">@ai.comedy.club.14</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">Languages &amp; strengths</h2>
+    <div class="rule"></div>
+    <div class="two">
+      <div class="panel">
+        <h3>Languages</h3>
+        <ul>
+          <li>Urdu — fluent, spoken and written</li>
+          <li>Roman Urdu — scripts, lessons and captions</li>
+          <li>English — working communication</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Strengths</h3>
+        <ul>
+          <li>Consistent daily output — one video, every day</li>
+          <li>Quality first: every video checked before posting</li>
+          <li>Makes difficult topics easy for beginners</li>
+          <li>Clean, readable design with correct spelling</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact">
+    <h2 id="contact">Let’s work together</h2>
+    <div class="rule"></div>
+    <p>Need a funny AI video, a poster, or beginner computer material in Roman Urdu? Message me on my Facebook Page — roz comedy, kabhi na kam!</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="https://www.facebook.com/ai.video.funny.141" target="_blank" rel="noopener">Message on Facebook</a>
+    </div>
+    <p id="copyNote" role="status" aria-live="polite"></p>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  Sooraj Kumar · AI Comedy Club 141 · Umerkot, Pakistan
+</footer>
+
+<script>
+  (function () {
+    var summary = [
+      "Sooraj Kumar — Umerkot, Pakistan",
+      "Digital Content Creator · AI Video Producer · Computer Education Designer",
+      "",
+      "Founder of AI Comedy Club 141: daily short Urdu comedy videos produced scene by scene with AI tools and published on Facebook, Instagram (@aicomedyclub141), YouTube (@aicomedyclub141) and TikTok (@ai.comedy.club.14), with custom thumbnails, titles, descriptions and hashtags.",
+      "",
+      "Design & learning materials for Super Sys-Tech Computers Centre, Umerkot: royal blue / navy / gold posters and beginner computer lessons and practice sheets in Roman Urdu.",
+      "",
+      "Facebook: https://www.facebook.com/ai.video.funny.141"
+    ].join("\n");
+
+    var btn = document.getElementById("copyBtn");
+    var note = document.getElementById("copyNote");
+    btn.addEventListener("click", function () {
+      function done(ok) {
+        note.textContent = ok
+          ? "CV summary copied — paste it anywhere you like."
+          : "Copy did not work here — the summary is on this page to read.";
+        if (ok) { btn.textContent = "Copied ✓"; }
+        setTimeout(function () { btn.textContent = "Copy CV summary"; }, 2600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary).then(function () { done(true); }, function () { done(false); });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = summary;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        done(ok);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
